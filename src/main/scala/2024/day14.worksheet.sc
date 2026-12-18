@@ -12,7 +12,7 @@ val (w, h) = (101, 103)
 val duration = 100
 val re = Regex("p=([\\d]+),([\\d]+) v=(-*[\\d]+),(-*[\\d]+)", "x", "y", "vx", "vy")
 
-val inputData = io.Source.fromFile("inputs/day14.txt").getLines().toSeq
+val inputData = io.Source.fromFile("inputs/2024/day14.txt").getLines().toSeq
 
 def computePositions(duration: Int) = inputData
 	.map(l =>

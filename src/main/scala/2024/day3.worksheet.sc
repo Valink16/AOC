@@ -2,7 +2,7 @@ import scala.util.matching.Regex
 
 val mulRe = new Regex("""(do\(\)|don't\(\))|mul\(([0-9]{1,3}),([0-9]{1,3})\)""", "do", "lhs", "rhs")
 
-val s = scala.io.Source.fromFile("inputs/day3.txt").mkString
+val s = scala.io.Source.fromFile("inputs/2024/day3.txt").mkString
 
 val firstMatch = mulRe.findAllMatchIn(s).next()
 

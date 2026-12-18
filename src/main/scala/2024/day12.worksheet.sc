@@ -5,7 +5,7 @@ case class Res(area: Int, perimeter: Int, otherPlots: List[Vec])
 
 val v = Vertex('X', false)
 
-val original_g: IndexedSeq[IndexedSeq[Vertex]] = io.Source.fromFile("inputs/day12.txt").getLines().map(line =>	
+val original_g: IndexedSeq[IndexedSeq[Vertex]] = io.Source.fromFile("inputs/2024/day12.txt").getLines().map(line =>	
 	line.map(c => Vertex(c, false)).toIndexedSeq
 ).toIndexedSeq
 

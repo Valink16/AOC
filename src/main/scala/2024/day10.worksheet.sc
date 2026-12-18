@@ -33,7 +33,7 @@ def computeScore(of: Vec, in: Array[Array[Vertex]]): Res =
 	in(of.y).update(of.x, current.copy(visited = true, rating = res.rating))
 	res
 
-val g = io.Source.fromFile("inputs/day10.txt").getLines()
+val g = io.Source.fromFile("inputs/2024/day10.txt").getLines()
 	.map(line => line.map(c =>
 		val h = c.toInt - '0'
 		Vertex(h, false, if h == 9 then 1 else 0)

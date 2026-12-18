@@ -24,7 +24,7 @@ def isTargetable(numbers: Seq[Long], ops: Seq[Op], target: Long) =
 
 	aux(numbers.reverse.toList, target)
 
-scala.io.Source.fromFile("inputs/day7.txt").getLines()
+scala.io.Source.fromFile("inputs/2024/day7.txt").getLines()
 	.map(l =>
 		val split = l.split(": ")
 		val target = split(0).toLong

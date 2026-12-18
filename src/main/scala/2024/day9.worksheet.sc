@@ -57,7 +57,7 @@ def compact2(fs: Array[Int]): Array[Int] =
 			case None => return fs
 	fs
 
-scala.io.Source.fromFile("inputs/day9.txt").getLines().map(line =>
+scala.io.Source.fromFile("inputs/2024/day9.txt").getLines().map(line =>
 	line.zipWithIndex.flatMap((c, i) =>
 		if i % 2 == 0 then
 			(0 until c.toInt - '0').map(_ => i / 2)

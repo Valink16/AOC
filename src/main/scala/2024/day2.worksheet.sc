@@ -1,4 +1,4 @@
-val source = scala.io.Source.fromFile("inputs/day2.txt")
+val source = scala.io.Source.fromFile("inputs/2024/day2.txt")
 
 def isSafeDampened(input: Array[Int]) =	
 	input.zipWithIndex.map((v, i) => input.patch(i, Nil, 1))

@@ -11,7 +11,7 @@ val directions = List(
 	Vec(-1, -1),
 )
 
-val s = scala.io.Source.fromFile("inputs/day4.txt")
+val s = scala.io.Source.fromFile("inputs/2024/day4.txt")
 
 // Build 2D array
 val array = s.getLines().map(s =>

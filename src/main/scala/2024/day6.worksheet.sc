@@ -108,7 +108,7 @@ extension (s: State)
 
 var guardPos = Vec(0, 0)
 
-val grid = scala.io.Source.fromFile("inputs/day6.txt")
+val grid = scala.io.Source.fromFile("inputs/2024/day6.txt")
 	.getLines()
 	.zipWithIndex.map((l, y) =>
 		l.zipWithIndex.map((c, x) =>

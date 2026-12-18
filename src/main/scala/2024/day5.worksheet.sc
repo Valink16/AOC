@@ -1,4 +1,4 @@
-val lines = scala.io.Source.fromFile("inputs/day5.txt").getLines()
+val lines = scala.io.Source.fromFile("inputs/2024/day5.txt").getLines()
 
 // PART 1
 val deps: Map[Int, List[Int]] = lines.takeWhile(!_.isBlank).map(d =>

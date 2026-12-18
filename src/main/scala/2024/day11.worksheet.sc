@@ -1,4 +1,4 @@
-val stones = io.Source.fromFile("inputs/day11.txt").getLines.next
+val stones = io.Source.fromFile("inputs/2024/day11.txt").getLines.next
 	.split(" ")
 	.map(_.toLong)
 	.toList

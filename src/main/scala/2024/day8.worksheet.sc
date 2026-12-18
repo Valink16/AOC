@@ -1,7 +1,7 @@
 import scala.annotation.tailrec
 case class Vec(x: Int, y: Int)
 
-val lines = scala.io.Source.fromFile("inputs/day8.txt")
+val lines = scala.io.Source.fromFile("inputs/2024/day8.txt")
 	.getLines().toSeq
 val (w, h) = (lines.head.length, lines.length)
 

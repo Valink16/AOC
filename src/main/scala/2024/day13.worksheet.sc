@@ -14,7 +14,7 @@ def solve(v1: Vec, v2: Vec, y: Vec): Option[Vec] =
 	else
 		None
 
-io.Source.fromFile("inputs/day13.txt").getLines()
+io.Source.fromFile("inputs/2024/day13.txt").getLines()
 	.grouped(4)
 	.map(p => p.takeWhile(l => !l.isBlank()).toSeq)
 	.map(p =>
